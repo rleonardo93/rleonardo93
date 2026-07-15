@@ -1,7 +1,7 @@
 # 👋 Hi, I'm Rúben Leonardo
 
 💼 Senior Java Developer with 10+ years of experience in backend  
-🔭 Currently working at Swiss Post Ltd.
+🔭 Currently working at Swiss Post Ltd.  
 🏦 Building scalable, resilient, and high-performance backend systems  
 
 ---
